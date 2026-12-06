@@ -1634,27 +1634,6 @@
   ],
   "2026-11-13": [
     {
-      "km": 46.9,
-      "type": "Ride",
-      "note": "46.9 km \u00b7 132 min \u00b7 125 W",
-      "done": true,
-      "sport": "ride",
-      "mins": 132,
-      "watts": 125,
-      "id": "20968825451"
-    },
-    {
-      "km": 18.3,
-      "type": "Ride",
-      "note": "18.3 km \u00b7 51 min \u00b7 NP 148 W",
-      "done": true,
-      "sport": "ride",
-      "mins": 51,
-      "watts": 130,
-      "np": 148,
-      "id": "20966471428"
-    },
-    {
       "km": 28.3,
       "type": "Ride",
       "note": "28.3 km \u00b7 78 min \u00b7 NP 165 W",
@@ -1903,5 +1882,17 @@
       "id": "21218948484"
     }
   ],
-  "_synced_at": "2026-12-05T23:42:29Z"
+  "2026-12-06": [
+    {
+      "km": 3.5,
+      "type": "Ride",
+      "note": "3.5 km \u00b7 24 min \u00b7 59 W",
+      "done": true,
+      "sport": "ride",
+      "mins": 24,
+      "watts": 59,
+      "id": "21244608786"
+    }
+  ],
+  "_synced_at": "2026-12-06T05:17:47Z"
 }
