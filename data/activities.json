@@ -1924,11 +1924,11 @@
     {
       "km": 22.1,
       "type": "Ride",
-      "note": "22.1 km \u00b7 92 min \u00b7 86 W",
+      "note": "22.1 km \u00b7 92 min \u00b7 118 W",
       "done": true,
       "sport": "ride",
       "mins": 92,
-      "watts": 86,
+      "watts": 118,
       "id": "21469456875"
     }
   ],
@@ -1936,13 +1936,13 @@
     {
       "km": 99.2,
       "type": "Ride",
-      "note": "99.2 km \u00b7 347 min \u00b7 96 W",
+      "note": "99.2 km \u00b7 347 min \u00b7 134 W",
       "done": true,
       "sport": "ride",
       "mins": 347,
-      "watts": 96,
+      "watts": 134,
       "id": "21469494197"
     }
   ],
-  "_synced_at": "2026-12-26T08:17:42Z"
+  "_synced_at": "2026-12-26T15:27:37Z"
 }
